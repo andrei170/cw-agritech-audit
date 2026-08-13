@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CW Agritech - Digital Presence Audit</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --ink:#e6edf3; --mut:#9aa7b4;
+    --line:#2a3340; --accent:#2f81f7; --good:#3fb950; --ok:#bb8009; --warn:#d29922;
+    --bad:#f85149; --gradF:#f85149; --gradD:#e8702a; --gradC:#d29922; --gradB:#3fb950; --gradA:#2ea043;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--mut);font-weight:600}
+  header{padding:46px 0 28px;border-bottom:1px solid var(--line);
+    background:radial-gradient(1200px 400px at 70% -10%,rgba(47,129,247,.18),transparent)}
+  h1{font-size:30px;font-weight:800;margin:10px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--mut);font-size:15px}
+  .hero{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:center;margin:34px 0 8px}
+  @media(max-width:760px){.hero{grid-template-columns:1fr}}
+  .gradecard{background:linear-gradient(160deg,#241c0e,#1c2330);border:1px solid var(--line);
+    border-radius:18px;padding:26px;text-align:center;position:relative;overflow:hidden}
+  .gradecard:before{content:"";position:absolute;inset:0;
+    background:radial-gradient(300px 160px at 50% 0,rgba(210,153,34,.2),transparent)}
+  .bigletter{font-size:96px;font-weight:900;line-height:1;color:var(--gradC);position:relative;
+    text-shadow:0 0 40px rgba(210,153,34,.4)}
+  .score100{font-size:18px;color:var(--mut);margin-top:6px;position:relative}
+  .heroread h2{font-size:21px;font-weight:800;margin-bottom:10px}
+  .heroread p{color:var(--mut);font-size:15.5px}
+  .heroread .tag{display:inline-block;margin-top:14px;padding:6px 12px;border:1px solid var(--line);
+    border-radius:999px;font-size:13px;color:var(--ink);background:var(--panel)}
+  section{padding:34px 0;border-bottom:1px solid var(--line)}
+  .h{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.14em;font-weight:700;margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .row{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+    display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+  .rname{font-weight:600;font-size:15px}
+  .bar{height:7px;background:#0b0f15;border-radius:99px;margin-top:9px;overflow:hidden}
+  .fill{height:100%;border-radius:99px}
+  .badge{font-weight:800;font-size:15px;min-width:46px;height:46px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;color:#0d1117}
+  .gF{background:var(--gradF)}.gD{background:var(--gradD)}.gC{background:var(--gradC)}
+  .gB{background:var(--gradB);color:#06210f}.gA{background:var(--gradA);color:#06210f}
+  .sc{font-size:12px;color:var(--mut);margin-top:3px}
+  .opp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.opp{grid-template-columns:1fr}}
+  .ocard{background:linear-gradient(160deg,#0f2417,#161b22);border:1px solid #1f6f3a;border-radius:14px;padding:20px;text-align:center}
+  .ocard .lab{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--mut)}
+  .ocard .big{font-size:30px;font-weight:900;color:var(--good);margin:8px 0 2px}
+  .ocard .small{font-size:13px;color:var(--mut)}
+  .oppnote{color:var(--mut);font-size:14px;margin-top:14px}
+  .arrow{display:flex;align-items:center;justify-content:center;gap:18px;margin:6px 0 2px;flex-wrap:wrap}
+  .pill{font-size:60px;font-weight:900;line-height:1}
+  .pill.from{color:var(--gradC)} .pill.to{color:var(--gradA)}
+  .pilllab{font-size:12px;color:var(--mut);text-align:center;text-transform:uppercase;letter-spacing:.1em}
+  .ar{font-size:34px;color:var(--mut)}
+  ul.road{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:760px){ul.road{grid-template-columns:1fr}}
+  ul.road li{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:8px;padding:11px 14px;font-size:14.5px}
+  .road2 li{border-left-color:var(--good)}
+  .cta{text-align:center;padding:40px 0 56px}
+  .cta h2{font-size:22px;font-weight:800;margin-bottom:8px}
+  .cta p{color:var(--mut);font-size:15px}
+  footer{color:var(--mut);font-size:12.5px;text-align:center;padding:22px 0 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Digital Presence Audit</div>
+    <h1>CW Agritech</h1>
+    <div class="sub">Brampton, Cumbria &nbsp;·&nbsp; Website, Enquiry Handling, Admin Load &amp; Automation Readiness</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="gradecard">
+      <div class="eyebrow" style="position:relative">Overall Grade</div>
+      <div class="bigletter">D+</div>
+      <div class="score100">47 / 100</div>
+    </div>
+    <div class="heroread">
+      <h2>500+ clients, 200+ projects - and every one of them handled by hand.</h2>
+      <p>CW Agritech has real credentials: a decade in precision farming technology, electrical engineering, and agricultural security systems, with genuine scale behind it. But the site's own contact form still has a placeholder "mail@example.com" link live in the footer, the enquiry form asks for nothing but a name and a message, and there is no booking system or CRM signal anywhere. Twenty hours a week of admin is not a mystery once you see how much of it has to be done manually because nothing is set up to do it automatically.</p>
+      <span class="tag">Real scale &nbsp;•&nbsp; Manual by default &nbsp;•&nbsp; A live placeholder email link</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="h">The Scorecard - 12 Categories</div>
+    <div class="grid">
+      <div class="row"><div><div class="rname">Brand &amp; Domain Architecture</div><div class="bar"><div class="fill" style="width:58%;background:var(--gradC)"></div></div><div class="sc">Own domain, branded email - the basics are solid</div></div><div class="badge gC">C+</div></div>
+      <div class="row"><div><div class="rname">Website Design &amp; UX</div><div class="bar"><div class="fill" style="width:50%;background:var(--gradC)"></div></div><div class="sc">Professional enough; a placeholder email link still live in the footer</div></div><div class="badge gC">C-</div></div>
+      <div class="row"><div><div class="rname">Mobile Experience</div><div class="bar"><div class="fill" style="width:55%;background:var(--gradC)"></div></div><div class="sc">Responsive; not built to convert or capture detail on a phone</div></div><div class="badge gC">C</div></div>
+      <div class="row"><div><div class="rname">Site Speed &amp; Technical</div><div class="bar"><div class="fill" style="width:48%;background:var(--gradC)"></div></div><div class="sc">Third-party trackers loaded, but no clear analytics ownership</div></div><div class="badge gC">C-</div></div>
+      <div class="row"><div><div class="rname">On-Page SEO</div><div class="bar"><div class="fill" style="width:42%;background:var(--gradD)"></div></div><div class="sc">Generic positioning copy; no service-specific landing pages</div></div><div class="badge gD">D+</div></div>
+      <div class="row"><div><div class="rname">Local SEO &amp; Google Profile</div><div class="bar"><div class="fill" style="width:40%;background:var(--gradD)"></div></div><div class="sc">No visible review count or Google presence for a 10-year firm</div></div><div class="badge gD">D+</div></div>
+      <div class="row"><div><div class="rname">Enquiry Capture</div><div class="bar"><div class="fill" style="width:20%;background:var(--gradF)"></div></div><div class="sc">Two fields only: name and a free-text message, nothing qualifying</div></div><div class="badge gF">F</div></div>
+      <div class="row"><div><div class="rname">Admin &amp; CRM System</div><div class="bar"><div class="fill" style="width:12%;background:var(--gradF)"></div></div><div class="sc">No booking, quoting, or CRM signal found anywhere on the site</div></div><div class="badge gF">F</div></div>
+      <div class="row"><div><div class="rname">Content &amp; Authority</div><div class="bar"><div class="fill" style="width:52%;background:var(--gradC)"></div></div><div class="sc">500+ clients and 200+ projects claimed; no case studies to back it</div></div><div class="badge gC">C</div></div>
+      <div class="row"><div><div class="rname">Reviews &amp; Reputation</div><div class="bar"><div class="fill" style="width:35%;background:var(--gradD)"></div></div><div class="sc">No review count or third-party proof surfaced anywhere</div></div><div class="badge gD">D</div></div>
+      <div class="row"><div><div class="rname">Social Media Presence</div><div class="bar"><div class="fill" style="width:15%;background:var(--gradF)"></div></div><div class="sc">Facebook, Instagram and Twitter links are all empty placeholders</div></div><div class="badge gF">F</div></div>
+      <div class="row"><div><div class="rname">Tracking &amp; Ads Readiness</div><div class="bar"><div class="fill" style="width:45%;background:var(--gradC)"></div></div><div class="sc">Trackers are present, but not clearly wired to a measurable funnel</div></div><div class="badge gC">C-</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="h">What the Numbers Say Today</div>
+    <div class="opp">
+      <div class="ocard"><div class="lab">Weekly admin hours, by Chris's own count</div><div class="big">20</div><div class="small">roughly half a working week</div></div>
+      <div class="ocard"><div class="lab">Fields on the enquiry form</div><div class="big">2</div><div class="small">name and a free-text box - nothing qualifying, nothing structured</div></div>
+      <div class="ocard"><div class="lab">Active social or booking links found</div><div class="big">0</div><div class="small">social icons exist; every one is an empty placeholder</div></div>
+    </div>
+    <p class="oppnote">Twenty hours a week of admin is not a staffing problem, it is a systems problem. A ten-year business with 500+ clients handling every enquiry, quote, and follow-up through a two-field contact form and a personal inbox is doing by hand exactly what a CRM and a structured enquiry form exist to automate. The fastest hours to win back are the ones spent re-typing the same information a customer already typed once.</p>
+  </section>
+
+  <section>
+    <div class="h">Projected Grade After Build</div>
+    <div class="arrow">
+      <div><div class="pill from">D+</div><div class="pilllab">Today · 47/100</div></div>
+      <div class="ar">→</div>
+      <div><div class="pill to">A-</div><div class="pilllab">After build · 87-90/100</div></div>
+    </div>
+    <p class="oppnote" style="text-align:center">The reputation and scale already exist. Structuring the intake and automating the repeat work is the fast, low-cost win here.</p>
+  </section>
+
+  <section>
+    <div class="h">Priority Roadmap - Fix First</div>
+    <ul class="road">
+      <li>Fix the placeholder email link and finish the footer</li>
+      <li>A structured enquiry form: service type, site location, urgency, contact preference</li>
+      <li>A CRM behind the form so nothing is re-typed twice</li>
+      <li>Automated acknowledgement and follow-up on every enquiry</li>
+    </ul>
+    <div class="h" style="margin-top:24px">Build Next - Compounding Growth</div>
+    <ul class="road road2">
+      <li>Case studies from the 200+ completed projects already claimed</li>
+      <li>A review-request step added once a job is marked complete</li>
+      <li>Real social profiles replacing the empty placeholder links</li>
+      <li>Tracking wired to the enquiry form so every source is measurable</li>
+    </ul>
+  </section>
+
+  <div class="cta">
+    <h2>The scale is real. The system to run it isn't there yet.</h2>
+    <p>Twenty hours a week is the cost of doing by hand what a CRM does automatically.</p>
+  </div>
+
+</div>
+
+<footer>Prepared by Andrei Givero · AG Consulting &nbsp;|&nbsp; andrei170.github.io/ag1</footer>
+</body>
+</html>
